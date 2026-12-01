@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Arbin — Version 2 Usability Testing</title>
+    <style>
+      body {
+        font: 16px/1.65 system-ui,sans-serif;
+        background: #f5f3f9;
+        color: #252238;
+        margin: 0;
+      }
+
+      main {
+        max-width: 850px;
+        margin: auto;
+        padding: 32px 20px;
+      }
+
+      header {
+        background: #4c3e73;
+        color: white;
+        padding: 32px;
+        border-radius: 16px;
+      }
+
+      h1 {
+        line-height: 1.2;
+        margin: 8px 0;
+      }
+
+      h2 {
+        color: #4c3e73;
+        font-size: 21px;
+      }
+
+      section {
+        background: white;
+        border: 1px solid #e5e0ee;
+        border-radius: 12px;
+        padding: 24px;
+        margin: 20px 0;
+      }
+
+      p {
+        margin: 12px 0;
+      }
+
+      .speaker {
+        color: #4c3e73;
+        font-weight: 700;
+      }
+
+      .flow {
+        background: #eee9fa;
+        border-left: 4px solid #7862b0;
+        padding: 12px;
+        margin: 14px 0;
+        font-size: 14px;
+      }
+
+      .note {
+        font-size: 14px;
+        color: #625b70;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+
+      td,th {
+        padding: 10px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+      }
+
+      th {
+        background: #eee9fa;
+      }
+
+      button {
+        padding: 10px 16px;
+        border: 0;
+        border-radius: 8px;
+        background: #4c3e73;
+        color: white;
+        cursor: pointer;
+      }
+
+      @media print {
+        body {
+          background: white;
+        }
+        button {
+          display: none;
+        }
+        section {
+          break-inside: avoid;
+        }
+        main {
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <small>DUX • NPAL² REDESIGN • USABILITY TESTING</small>
+        <h1>Arbin — Version 2</h1>
+        <div>Returning participant · Current NP student · V1 → V2</div>
+        <div>Estimated duration: 7–10 minutes</div>
+      </header>
+      <p class="note">Rehearsal script only. Suggested participant responses are simulated and must not be presented as actual research evidence. Verify prototype connections before recording.</p>
+      <button onclick="window.print()">Print / Save as PDF</button>
+      <section>
+        <h2>Introduction</h2>
+        <p><span class="speaker">Interviewer:</span> Welcome back, Arbin. Previously, you tested Version 1 of my NPAL redesign. Since then, I have made several improvements to how academic information is organised and accessed. Today, I would like you to explore Version 2 and share your thoughts compared to your previous experience. Are you comfortable with me recording this session?</p>
+        <p><span class="speaker">Arbin:</span> Yeah, sure.</p>
+        <p><span class="speaker">Interviewer:</span> Before we begin, what do you remember about Version 1?</p>
+        <p><span class="speaker">Arbin:</span> It was quite straightforward. The basic functions were there, but I felt that I still had to navigate around to find certain information. It could have been more convenient for everyday use.</p>
+      </section>
+      <section>
+        <h2>Task 1 — First Impression</h2>
+        <div class="flow">
+          <strong>Suggested interaction flow:</strong>
+        </div>
+        <p><span class="speaker">Interviewer:</span> Take a few seconds to look at the homepage without clicking anything. What is your first impression compared to Version 1?</p>
+        <p><span class="speaker">Arbin:</span> It looks more organised, and there are more useful shortcuts. It feels more like an actual student portal now rather than just a collection of different pages.</p>
+        <p><span class="speaker">Interviewer:</span> What catches your attention first?</p>
+        <p><span class="speaker">Arbin:</span> Probably the Quick Access section because it's quite large. I can immediately see the different things I can access.</p>
+        <p><span class="speaker">Interviewer:</span> Is there anything you would change about the homepage?</p>
+        <p><span class="speaker">Arbin:</span> I think the shortcuts take up quite a lot of space. If I'm opening the app before class, I would rather see my upcoming lesson immediately instead of looking through all the shortcuts first.</p>
+      </section>
+      <section>
+        <h2>Task 2 — Smart Dashboard</h2>
+        <p><span class="speaker">Interviewer:</span> Imagine that you have just arrived at school. Find your next lesson and identify its module, time and venue. Please think aloud as you navigate.</p>
+        <p><span class="speaker">Arbin:</span> I'll scroll down a little. Okay, I can see Designing User Experience here. I'll open that to see more information.</p>
+        <div class="flow">
+          <strong>Suggested interaction flow:</strong>
+        </div>
+        <p><span class="speaker">Interviewer:</span> How was that experience compared to Version 1?</p>
+        <p><span class="speaker">Arbin:</span> It's more convenient because the lesson is accessible from the homepage. I don't necessarily have to open the timetable and find the class myself.</p>
+        <p><span class="speaker">Interviewer:</span> Was there anything that made this task difficult?</p>
+        <p><span class="speaker">Arbin:</span> Not really difficult, but the lesson card could be positioned higher. It's probably one of the most important things students would want to see.</p>
+        <p><span class="speaker">Interviewer:</span> Now, find out which assignment is due first.</p>
+        <p><span class="speaker">Arbin:</span> I'll go back to the homepage and look under the academic priorities. I can see DUX ASG1 here, so I'll open that.</p>
+        <div class="flow">
+          <strong>Suggested interaction flow:</strong>
+        </div>
+        <p><span class="speaker">Interviewer:</span> What do you think about the way deadlines are presented?</p>
+        <p><span class="speaker">Arbin:</span> It's useful that they're grouped together and ordered by due date. Maybe the most urgent assignment could stand out more visually so I don't need to read everything.</p>
+      </section>
+      <section>
+        <h2>Task 3 — Integrated Academic Planner</h2>
+        <p><span class="speaker">Interviewer:</span> Imagine that you want to plan your schedule for the upcoming week. Find your weekly class schedule.</p>
+        <p><span class="speaker">Arbin:</span> I'll select Planner from the homepage. It shows my classes for today, and there are options for Day, Week and Month. I'll select Week.</p>
+        <div class="flow">
+          <strong>Suggested interaction flow:</strong>
+        </div>
+        <p><span class="speaker">Interviewer:</span> What do you think about having these different timetable views?</p>
+        <p><span class="speaker">Arbin:</span> It's quite useful. Sometimes I only want to know what classes I have today, but other times I want to plan my entire week. Having all three views makes it more flexible.</p>
+        <p><span class="speaker">Interviewer:</span> Is the weekly timetable easy to understand?</p>
+        <p><span class="speaker">Arbin:</span> Generally, yes. The only thing is that some of the information looks quite compact. Maybe the spacing and text size could be adjusted so it's easier to read on a phone.</p>
+      </section>
+      <section>
+        <h2>Task 4 — Teaching Materials</h2>
+        <p><span class="speaker">Interviewer:</span> Imagine that you want to prepare for your upcoming DUX lesson. Find and open the learning materials for the lesson on research and framing.</p>
+        <p><span class="speaker">Arbin:</span> I'll select the DUX lesson from the weekly timetable. There is a Teaching Materials option here. I'll open that and select the Week 2 resource.</p>
+        <div class="flow">
+          <strong>Suggested interaction flow:</strong>
+        </div>
+        <p><span class="speaker">Interviewer:</span> How useful is having teaching materials accessible through the timetable?</p>
+        <p><span class="speaker">Arbin:</span> I think it's very useful. Normally, I would check my timetable and then go somewhere else to find the learning materials. Having them together makes more sense.</p>
+        <p><span class="speaker">Interviewer:</span> Can you also find out what you need to prepare before attending the lesson?</p>
+        <p><span class="speaker">Arbin:</span> There's a Lesson Preparation option here. It tells me to read the Week 2 slides and bring my wireframes.</p>
+        <div class="flow">
+          <strong>Suggested interaction flow:</strong>
+        </div>
+        <p><span class="speaker">Interviewer:</span> What do you think about the presentation of the lesson preparation information?</p>
+        <p><span class="speaker">Arbin:</span> The information is useful and easy enough to understand. I think the important instructions could be highlighted more clearly, though. Everything looks quite similar in terms of the cards and text.</p>
+      </section>
+      <section>
+        <h2>Task 5 — Student Passport</h2>
+        <p><span class="speaker">Interviewer:</span> Imagine that your semester results have recently been released. Find your latest semester GPA and your cumulative GPA.</p>
+        <p><span class="speaker">Arbin:</span> I'll return to the homepage and select my profile. There's a Student Passport page with my academic information. I'll open Academic Results to find the latest semester.</p>
+        <div class="flow">
+          <strong>Suggested interaction flow:</strong>
+        </div>
+        <p><span class="speaker">Arbin:</span> My latest semester GPA is 3.80, and my cumulative GPA is 3.60.</p>
+        <p><span class="speaker">Interviewer:</span> Can you find out how your GPA has changed across the semesters?</p>
+        <p><span class="speaker">Arbin:</span> I'll return to the results overview and open the cumulative GPA section. I can see that it has been increasing from 3.40 to 3.50 and then 3.60.</p>
+        <div class="flow">
+          <strong>Suggested interaction flow:</strong>
+        </div>
+        <p><span class="speaker">Interviewer:</span> What do you think about the GPA progression graph?</p>
+        <p><span class="speaker">Arbin:</span> It's useful because I can see my progress instead of just looking at my current GPA. The bar chart works, but I think a line graph might make the progression easier to understand at a glance.</p>
+        <p><span class="speaker">Interviewer:</span> Now imagine that you are preparing for an internship application. Where would you find your CCA achievements?</p>
+        <p><span class="speaker">Arbin:</span> I'll return to the Student Passport and select CCA and Achievements.</p>
+        <div class="flow">
+          <strong>Suggested interaction flow:</strong>
+        </div>
+        <p><span class="speaker">Interviewer:</span> What do you think about having all this information within the Student Passport?</p>
+        <p><span class="speaker">Arbin:</span> It's quite convenient. Instead of having my results, personal information and achievements in separate areas, I know that I can access everything related to me from here.</p>
+      </section>
+      <section>
+        <h2>Task 6 — Visual Design Evaluation</h2>
+        <p><span class="speaker">Interviewer:</span> Now that you have explored the different sections, what do you think about the overall visual design?</p>
+        <p><span class="speaker">Arbin:</span> It's definitely more developed than Version 1. The layout is consistent, but some pages still feel quite crowded, especially when there are many cards and shortcuts.</p>
+        <p><span class="speaker">Interviewer:</span> What do you think about the colours and typography?</p>
+        <p><span class="speaker">Arbin:</span> The colours are suitable, but I think they could be used more intentionally. Important information could have stronger emphasis, while less important information could be more subtle.</p>
+        <p><span class="speaker">Interviewer:</span> Are there any changes you would make to the buttons or icons?</p>
+        <p><span class="speaker">Arbin:</span> I wouldn't remove the shortcuts because they're useful. I would probably make them more compact and improve the spacing so they don't take up too much of the screen.</p>
+        <p><span class="speaker">Interviewer:</span> Do you feel that the current features are sufficient?</p>
+        <p><span class="speaker">Arbin:</span> Yeah, I think the main features are already there. I would focus more on making everything look cleaner and easier to read rather than adding more features.</p>
+      </section>
+      <section>
+        <h2>Post-Test Questions</h2>
+        <p><span class="speaker">Interviewer:</span> Which of the three main features did you find most useful?</p>
+        <p><span class="speaker">Arbin:</span> The Academic Planner, especially because the teaching materials and lesson preparation are connected to the timetable.</p>
+        <p><span class="speaker">Interviewer:</span> Compared to Version 1, would you prefer using Version 2?</p>
+        <p><span class="speaker">Arbin:</span> Yeah. Version 2 feels more practical for everyday use. I can access more relevant information without having to navigate through as many unrelated pages.</p>
+        <p><span class="speaker">Interviewer:</span> On a scale of 1 to 5, how would you rate Version 2's ease of use?</p>
+        <p><span class="speaker">Arbin:</span> Probably a 4 out of 5. The functionality is good, but the visual presentation could still be improved.</p>
+        <p><span class="speaker">Interviewer:</span> If you could recommend one main improvement for the next version, what would it be?</p>
+        <p><span class="speaker">Arbin:</span> Improve the visual hierarchy. Put the most important information first, make the pages less crowded and ensure everything is consistent. I think the existing functionality is already sufficient.</p>
+      </section>
+      <section>
+        <h2>Closing</h2>
+        <p><span class="speaker">Interviewer:</span> Thank you, Arbin. Your feedback will help guide the final refinement of the prototype.</p>
+        <p><span class="speaker">Arbin:</span> No problem.</p>
+      </section>
+      <section>
+        <h2>Proposed feedback alignment: V2 → V3</h2>
+        <table>
+          <tr>
+            <th>Potential feedback</th>
+            <th>Design refinement</th>
+          </tr>
+          <tr>
+            <td>Quick Access takes up too much space</td>
+            <td>Compact shortcut layout</td>
+          </tr>
+          <tr>
+            <td>Upcoming lesson should be more prominent</td>
+            <td>Move lesson card above Quick Access</td>
+          </tr>
+          <tr>
+            <td>Urgent deadlines need greater emphasis</td>
+            <td>Improve visual hierarchy</td>
+          </tr>
+          <tr>
+            <td>Weekly timetable feels compact</td>
+            <td>Refine timetable readability</td>
+          </tr>
+          <tr>
+            <td>Preparation instructions look too similar</td>
+            <td>Improve typography and emphasis</td>
+          </tr>
+          <tr>
+            <td>GPA progression could be clearer</td>
+            <td>Replace bar chart with line graph</td>
+          </tr>
+          <tr>
+            <td>Existing shortcuts are useful</td>
+            <td>Retain existing functionality</td>
+          </tr>
+          <tr>
+            <td>Some pages feel crowded</td>
+            <td>Refine spacing, cards and padding</td>
+          </tr>
+        </table>
+      </section>
+      <p class="note">Source: <a href="https://www.figma.com/design/FqWLCvlC7TrRPaXJP3w1Ko/DUX-Asg1?node-id=1-2301">Version 2 NPAL Figma prototype</a>. Frame names and content were checked; clickable transitions remain unverified.</p>
+    </main>
+  </body>
+</html>
